@@ -1,0 +1,23 @@
+[
+  {
+    "id": "40bbbee4-6ab5-4aea-ba34-3f8c9cd9120d",
+    "username": "testuser",
+    "email": "test@example.com",
+    "password": "$2a$12$qA8ZDwVt/jGOcq20qG0loue0514QyY6gTV4UgNSoEUq3QtFut/kvq",
+    "createdAt": "2026-06-09T06:24:05.574Z"
+  },
+  {
+    "id": "4a10a3d8-deec-4f82-aa5f-f501097d1441",
+    "username": "test_runner",
+    "email": "user_1780986278609@example.com",
+    "password": "$2a$12$CpDWwJGdUKjydQ3T.4cvF.PL.xjXpxPPqIDuj40mjFgYu0idva47O",
+    "createdAt": "2026-06-09T06:24:38.981Z"
+  },
+  {
+    "id": "8e435faf-4009-47bd-8a81-b02669bd2451",
+    "username": "krishu123",
+    "email": "krishna90k2006@gmail.com",
+    "password": "$2a$12$94g8fLkIX/nac7Q3xPHAy.lHELi8AONC2fpvLVbd/yMf43u01kRmO",
+    "createdAt": "2026-06-09T07:21:36.972Z"
+  }
+]
